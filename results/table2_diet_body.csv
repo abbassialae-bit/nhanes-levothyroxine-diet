@@ -1,0 +1,81 @@
+sample,domain,outcome,n LT4,n controls,LT4 weighted mean,controls weighted mean,% difference (adjusted),CI95 low,CI95 high,p,q (FDR within sample)
+A. main,body,Energy intake (kcal/day),957,13853,1748.0238,2056.2721,-2.5934,-5.7594,0.6788,0.1191,0.4763
+A. main,body,Energy intake per kg body weight,944,13724,22.6683,26.2545,-6.48,-9.8793,-2.9524,0.0004,0.0039
+A. main,body,Body mass index,944,13696,29.8596,28.6158,4.3589,2.2363,6.5256,0.0,0.0009
+A. main,body,Waist circumference,906,13320,100.784,98.098,2.3844,0.8001,3.9937,0.0031,0.0204
+A. main,nutrient,Protein (g/1000 kcal),957,13853,39.3358,39.5114,-0.2025,-2.8842,2.5534,0.8841,0.9895
+A. main,nutrient,Carbohydrate (g/1000 kcal),957,13853,124.1103,123.5613,-0.0162,-2.397,2.4226,0.9895,0.9895
+A. main,nutrient,Total sugars (g/1000 kcal),957,13853,55.746,55.1958,0.1637,-4.3746,4.9175,0.9449,0.9895
+A. main,nutrient,Total fat (g/1000 kcal),957,13853,37.2144,36.7533,-0.6707,-2.758,1.4615,0.5346,0.972
+A. main,nutrient,Saturated fat (g/1000 kcal),957,13853,12.1985,11.9138,0.1077,-2.8242,3.1281,0.9434,0.9895
+A. main,nutrient,Dietary fibre (g/1000 kcal),957,13853,9.2918,8.3989,-0.202,-5.1231,4.9743,0.9375,0.9895
+A. main,nutrient,Calcium (mg/1000 kcal),957,13853,502.4513,471.9041,-0.376,-3.7229,3.0873,0.8289,0.9895
+A. main,nutrient,Iron (mg/1000 kcal),957,13853,7.8639,7.5008,-1.7786,-5.6513,2.253,0.3819,0.886
+A. main,nutrient,Magnesium (mg/1000 kcal),957,13853,157.6237,149.4887,-1.4287,-4.3053,1.5344,0.341,0.886
+A. main,nutrient,Zinc (mg/1000 kcal),957,13853,5.8884,5.6491,0.9196,-3.3069,5.3309,0.6749,0.9895
+A. main,nutrient,Selenium (µg/1000 kcal),957,13853,54.473,53.8771,1.8617,-2.4098,6.3202,0.3987,0.886
+A. main,nutrient,Vitamin D (µg/1000 kcal),957,13853,2.533,2.3039,-1.5737,-10.6502,8.4248,0.7479,0.9895
+A. main,nutrient,Vitamin B12 (µg/1000 kcal),957,13853,3.0242,2.5671,11.5741,-3.9696,29.6337,0.1525,0.5083
+A. main,nutrient,Sodium (mg/1000 kcal),957,13853,1689.9865,1694.7347,-0.4536,-3.1681,2.337,0.7472,0.9895
+A. main,nutrient,Caffeine (mg/1000 kcal),957,13853,102.5518,95.7815,-9.8948,-18.6978,-0.1388,0.047,0.2349
+A. main,nutrient,Alcohol (g/1000 kcal),957,13853,4.0656,4.3716,12.3401,-17.8317,53.5908,0.4659,0.9318
+B. controls without self-reported thyroid problem,body,Energy intake (kcal/day),957,13304,1748.0238,2066.0045,-2.4856,-5.6098,0.742,0.1298,0.5191
+B. controls without self-reported thyroid problem,body,Energy intake per kg body weight,944,13182,22.6683,26.328,-6.3371,-9.7509,-2.7942,0.0005,0.0055
+B. controls without self-reported thyroid problem,body,Body mass index,944,13156,29.8596,28.6023,4.3863,2.2326,6.5854,0.0001,0.0011
+B. controls without self-reported thyroid problem,body,Waist circumference,906,12803,100.784,98.0925,2.3701,0.7414,4.0252,0.0042,0.028
+B. controls without self-reported thyroid problem,nutrient,Protein (g/1000 kcal),957,13304,39.3358,39.5486,-0.3277,-3.0165,2.4357,0.814,0.9496
+B. controls without self-reported thyroid problem,nutrient,Carbohydrate (g/1000 kcal),957,13304,124.1103,123.3659,0.1812,-2.1757,2.5949,0.8815,0.9496
+B. controls without self-reported thyroid problem,nutrient,Total sugars (g/1000 kcal),957,13304,55.746,55.1044,0.2714,-4.3326,5.097,0.91,0.9496
+B. controls without self-reported thyroid problem,nutrient,Total fat (g/1000 kcal),957,13304,37.2144,36.7677,-0.7787,-2.8941,1.3827,0.4771,0.9233
+B. controls without self-reported thyroid problem,nutrient,Saturated fat (g/1000 kcal),957,13304,12.1985,11.9253,-0.0975,-3.0758,2.9724,0.9496,0.9496
+B. controls without self-reported thyroid problem,nutrient,Dietary fibre (g/1000 kcal),957,13304,9.2918,8.3474,0.3036,-4.6001,5.4595,0.9056,0.9496
+B. controls without self-reported thyroid problem,nutrient,Calcium (mg/1000 kcal),957,13304,502.4513,471.4545,-0.4353,-3.7562,3.0002,0.801,0.9496
+B. controls without self-reported thyroid problem,nutrient,Iron (mg/1000 kcal),957,13304,7.8639,7.483,-1.64,-5.5683,2.4517,0.4265,0.9233
+B. controls without self-reported thyroid problem,nutrient,Magnesium (mg/1000 kcal),957,13304,157.6237,149.1186,-1.3505,-4.252,1.639,0.372,0.9233
+B. controls without self-reported thyroid problem,nutrient,Zinc (mg/1000 kcal),957,13304,5.8884,5.6572,0.5905,-3.6514,5.019,0.7888,0.9496
+B. controls without self-reported thyroid problem,nutrient,Selenium (µg/1000 kcal),957,13304,54.473,53.9045,1.7971,-2.4442,6.2228,0.412,0.9233
+B. controls without self-reported thyroid problem,nutrient,Vitamin D (µg/1000 kcal),957,13304,2.533,2.3081,-2.3364,-11.4042,7.6595,0.6344,0.9496
+B. controls without self-reported thyroid problem,nutrient,Vitamin B12 (µg/1000 kcal),957,13304,3.0242,2.5793,10.5321,-4.9335,28.5138,0.1929,0.643
+B. controls without self-reported thyroid problem,nutrient,Sodium (mg/1000 kcal),957,13304,1689.9865,1695.2539,-0.4686,-3.1863,2.3253,0.7395,0.9496
+B. controls without self-reported thyroid problem,nutrient,Caffeine (mg/1000 kcal),957,13304,102.5518,95.8522,-10.7244,-19.7657,-0.6642,0.0373,0.1866
+B. controls without self-reported thyroid problem,nutrient,Alcohol (g/1000 kcal),957,13304,4.0656,4.4217,11.0745,-18.6028,51.572,0.5078,0.9233
+C. women only,body,Energy intake (kcal/day),739,6898,1639.4664,1746.0095,-2.8991,-6.2399,0.5608,0.0996,0.3218
+C. women only,body,Energy intake per kg body weight,729,6831,22.395,24.584,-6.7164,-10.2743,-3.0174,0.0005,0.0083
+C. women only,body,Body mass index,729,6823,29.6886,28.6647,4.3275,1.7691,6.9502,0.0008,0.0083
+C. women only,body,Waist circumference,701,6611,98.5459,95.2503,2.4236,0.6663,4.2116,0.0067,0.0446
+C. women only,nutrient,Protein (g/1000 kcal),739,6898,39.3239,38.8497,0.4167,-2.7046,3.6381,0.7963,0.9815
+C. women only,nutrient,Carbohydrate (g/1000 kcal),739,6898,125.6073,126.691,0.0323,-2.6663,2.8057,0.9815,0.9815
+C. women only,nutrient,Total sugars (g/1000 kcal),739,6898,56.5209,57.7995,-0.5423,-4.9457,4.0651,0.8139,0.9815
+C. women only,nutrient,Total fat (g/1000 kcal),739,6898,36.7999,36.7366,-1.4937,-3.8028,0.8709,0.2137,0.5167
+C. women only,nutrient,Saturated fat (g/1000 kcal),739,6898,12.1426,11.9402,-0.215,-3.4808,3.1614,0.8991,0.9815
+C. women only,nutrient,Dietary fibre (g/1000 kcal),739,6898,9.5881,8.873,1.0391,-4.7727,7.2056,0.7323,0.9815
+C. women only,nutrient,Calcium (mg/1000 kcal),739,6898,515.1472,497.5002,-0.3182,-4.5405,4.0909,0.8852,0.9815
+C. women only,nutrient,Iron (mg/1000 kcal),739,6898,7.9799,7.6298,0.0744,-4.5016,4.8696,0.9751,0.9815
+C. women only,nutrient,Magnesium (mg/1000 kcal),739,6898,160.8691,155.2604,-0.8279,-4.2065,2.6698,0.6383,0.9815
+C. women only,nutrient,Zinc (mg/1000 kcal),739,6898,5.957,5.5516,3.1696,-1.9821,8.5921,0.2325,0.5167
+C. women only,nutrient,Selenium (µg/1000 kcal),739,6898,55.1016,52.9324,4.066,-0.9339,9.3183,0.1126,0.3218
+C. women only,nutrient,Vitamin D (µg/1000 kcal),739,6898,2.5197,2.3389,-1.1902,-10.0389,8.5288,0.8025,0.9815
+C. women only,nutrient,Vitamin B12 (µg/1000 kcal),739,6898,3.0964,2.4626,20.8548,0.8402,44.8419,0.0403,0.1612
+C. women only,nutrient,Sodium (mg/1000 kcal),739,6898,1684.7211,1693.622,-0.2951,-3.1712,2.6663,0.8431,0.9815
+C. women only,nutrient,Caffeine (mg/1000 kcal),739,6898,97.2975,99.1805,-14.1267,-24.266,-2.6301,0.0175,0.0876
+C. women only,nutrient,Alcohol (g/1000 kcal),739,6898,3.8937,3.2403,21.5624,-19.7538,84.1509,0.3568,0.7136
+"D. thyroid subsample, TSH 0.34-5.6",body,Energy intake (kcal/day),388,6944,1759.5278,2042.9365,1.6169,-2.9869,6.4393,0.4977,0.7835
+"D. thyroid subsample, TSH 0.34-5.6",body,Energy intake per kg body weight,382,6880,23.0305,26.1171,-3.0293,-7.4397,1.5912,0.1952,0.6508
+"D. thyroid subsample, TSH 0.34-5.6",body,Body mass index,382,6869,29.7192,28.5347,4.7954,1.2137,8.5038,0.0083,0.1426
+"D. thyroid subsample, TSH 0.34-5.6",body,Waist circumference,368,6730,100.1151,97.8212,2.3952,-0.0816,4.9333,0.0581,0.3778
+"D. thyroid subsample, TSH 0.34-5.6",nutrient,Protein (g/1000 kcal),388,6944,39.6189,39.3891,-0.0069,-4.5131,4.7121,0.9977,0.9977
+"D. thyroid subsample, TSH 0.34-5.6",nutrient,Carbohydrate (g/1000 kcal),388,6944,124.5647,123.2404,0.4984,-2.3042,3.3813,0.7305,0.8116
+"D. thyroid subsample, TSH 0.34-5.6",nutrient,Total sugars (g/1000 kcal),388,6944,57.0086,55.3871,2.6769,-2.9634,8.645,0.3595,0.7835
+"D. thyroid subsample, TSH 0.34-5.6",nutrient,Total fat (g/1000 kcal),388,6944,36.9072,37.0303,-2.7142,-6.2688,0.9751,0.1473,0.5894
+"D. thyroid subsample, TSH 0.34-5.6",nutrient,Saturated fat (g/1000 kcal),388,6944,12.2888,12.0761,-1.0006,-5.3178,3.5135,0.6584,0.7835
+"D. thyroid subsample, TSH 0.34-5.6",nutrient,Dietary fibre (g/1000 kcal),388,6944,9.2012,8.2268,-1.9935,-9.2699,5.8665,0.6089,0.7835
+"D. thyroid subsample, TSH 0.34-5.6",nutrient,Calcium (mg/1000 kcal),388,6944,503.1716,467.3455,-1.1784,-6.0134,3.9053,0.6433,0.7835
+"D. thyroid subsample, TSH 0.34-5.6",nutrient,Iron (mg/1000 kcal),388,6944,7.9942,7.4832,-2.3274,-7.6871,3.3435,0.4135,0.7835
+"D. thyroid subsample, TSH 0.34-5.6",nutrient,Magnesium (mg/1000 kcal),388,6944,157.6461,147.6703,-2.1806,-6.4538,2.2878,0.3333,0.7835
+"D. thyroid subsample, TSH 0.34-5.6",nutrient,Zinc (mg/1000 kcal),388,6944,5.9424,5.7353,-1.6047,-7.5102,4.6778,0.6085,0.7835
+"D. thyroid subsample, TSH 0.34-5.6",nutrient,Selenium (µg/1000 kcal),388,6944,54.0852,53.1744,1.4917,-5.1077,8.5501,0.666,0.7835
+"D. thyroid subsample, TSH 0.34-5.6",nutrient,Vitamin D (µg/1000 kcal),388,6944,2.517,2.2475,-1.9073,-14.2854,12.2582,0.7796,0.8207
+"D. thyroid subsample, TSH 0.34-5.6",nutrient,Vitamin B12 (µg/1000 kcal),388,6944,2.8676,2.5657,5.7512,-9.2623,23.2488,0.4741,0.7835
+"D. thyroid subsample, TSH 0.34-5.6",nutrient,Sodium (mg/1000 kcal),388,6944,1668.7281,1684.7678,-1.8399,-5.9412,2.4403,0.3938,0.7835
+"D. thyroid subsample, TSH 0.34-5.6",nutrient,Caffeine (mg/1000 kcal),388,6944,96.4308,99.4318,-19.2823,-31.9917,-4.1978,0.0143,0.1426
+"D. thyroid subsample, TSH 0.34-5.6",nutrient,Alcohol (g/1000 kcal),388,6944,4.1285,4.231,35.2347,-3.058,88.6533,0.0756,0.3778

@@ -1,0 +1,5 @@
+sample,OR obesity,CI95 low,CI95 high,p,n
+A. main,1.3383,1.1088,1.6153,0.0024,14640
+B. controls without self-reported thyroid problem,1.3457,1.1093,1.6326,0.0026,14100
+C. women only,1.2761,1.0215,1.5942,0.0318,7552
+"D. thyroid subsample, TSH 0.34-5.6",1.3422,0.9712,1.8548,0.0746,7251
